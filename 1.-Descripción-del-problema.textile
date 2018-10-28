@@ -1,1 +1,3 @@
+**Breve descripción del problema
+
 Realizar un videojuego de tipo Online Battle Arena similar a League of Legends, donde el usuario pueda controlar un grupo de soldados que deberán superar obstáculos y enemigos que defenderán una gema, este consta de varios niveles con una dificultad cada vez mayor
