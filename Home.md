@@ -5,13 +5,13 @@
 
 **Creado por:**
 
-*Christian Alpizar Monge, 2017146794
-*Yendry
-*Jose Antonio Ortega González, 2017101758
-*Diego Andrey Sibaja Garro, 2017101898
+* Christian Alpizar Monge, 2017146794
+* Yendry
+* Jose Antonio Ortega González, 2017101758
+* Diego Andrey Sibaja Garro, 2017101898
 
 **Profesor:**
 
-*Ing. Isaac Ramírez
+* Ing. Isaac Ramírez
 
 **II Semestre 2018**
